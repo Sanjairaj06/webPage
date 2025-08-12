@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: rgba(68, 59, 8, 0.836);
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+}
+nav {
+  background-color: rgba(179, 171, 171, 0.575);
+  overflow: hidden;
+}
+nav a {
+  float: left;
+  display: block;
+  color: rgb(9, 3, 12);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+nav a:hover {
+  background-color: #555;
+}
+.content {
+  padding: 20px;
+}
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
